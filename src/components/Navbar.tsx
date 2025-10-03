@@ -9,7 +9,7 @@ export default function Navbar() {
           <img
             src="/faisal.jpg"
             alt="Faisal Hayat"
-            style={{ width: "40px", height: "40px", borderRadius: "50%" }}
+            style={{ width: "80px", height: "80px", borderRadius: "50%" }}
           />
         </div>
 

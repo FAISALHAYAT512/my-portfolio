@@ -7,6 +7,7 @@ export default function HomePage() {
         I am Faisal Hayat, a passionate International Relations student and aspiring AI & Web Developer. 
         My portfolio showcases my academic journey, professional goals, and innovative projects.
       </p>
-    </section>
+      
+          </section>
   );
 }
